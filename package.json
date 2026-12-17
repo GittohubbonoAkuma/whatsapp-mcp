@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for chosen WhatsApp groups",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test.js",
+    "setup": "node index.js setup",
+    "start": "node index.js serve"
+  },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@whiskeysockets/baileys": "^7.2.3",
+    "express": "^5.3.0",
+    "qrcode-terminal": "^0.12.0",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true
+}
